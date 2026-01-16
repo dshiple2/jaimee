@@ -1,0 +1,8 @@
+openai-whisper
+transformers
+sentence-transformers
+youtube-search
+sounddevice
+numpy
+torch
+ffmpeg-python
